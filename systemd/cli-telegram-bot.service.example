@@ -1,0 +1,15 @@
+[Unit]
+Description=CLI Telegram Remote Control Bot
+After=network.target
+
+[Service]
+Type=simple
+User=REPLACE_WITH_YOUR_USER
+WorkingDirectory=/REPLACE/WITH/ABSOLUTE/PATH/TO/CLI-Telegram-Remote-Control
+ExecStart=/REPLACE/WITH/ABSOLUTE/PATH/TO/CLI-Telegram-Remote-Control/.venv/bin/python bot.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
